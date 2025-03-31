@@ -88,7 +88,10 @@ Welcome to the Sky-hop-Adventure wiki!
 <h2>Media</h2>
 
 <ul>
-  <li><strong>Screenshots:</strong> Include images of the current game state.</li>
-  <li><strong>Video Demonstration:</strong> Upload a video showing movement and navigation.</li>
+  <li><strong>Screenshots:</strong> 
+![Screenshot 2025-03-28 163730](https://github.com/user-attachments/assets/31d0598a-055e-4286-a1b4-428688af5bd5)
+![Screenshot 2025-03-28 163812](https://github.com/user-attachments/assets/adf33969-5de8-49ae-a98a-76ba222c1ac3)
+.</li>
+  <li><strong>Video Demonstration:</strong></li>
 </ul>
 
