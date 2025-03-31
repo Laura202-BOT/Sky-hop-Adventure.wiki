@@ -1,9 +1,4 @@
-How to Run the Game
-Download the Executable: [Insert GitHub Link]
-
-Extract Files: Ensure all necessary game files are in the same folder.
-
-Run the Game: Double-click the executable (.exe) to start.
+<h1>How to Run the Game</h1>
 
 Controls:
 
@@ -15,6 +10,6 @@ Interact: E
 
 Pause: ESC
 
-Survey Instructions
+<h2>Survey Instructions</h2>
 Players are encouraged to fill out a short survey on their experience.
 https://docs.google.com/forms/d/1h1k3AA0cK7mmAzfDEHdm1mttzMS8ErgEbf0X0T9iBQA/edit 
